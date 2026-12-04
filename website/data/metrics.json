@@ -1085,6 +1085,12 @@
    "total": 121,
    "views14": 0,
    "uniques14": 0
+  },
+  {
+   "date": "2026-12-04",
+   "total": 123,
+   "views14": 0,
+   "uniques14": 0
   }
  ],
  "releases": [
@@ -1093,7 +1099,7 @@
    "assets": [
     {
      "name": "MIA-Toolkit-0.1.13.dmg",
-     "count": 20
+     "count": 21
     },
     {
      "name": "MIA-Toolkit-Setup-0.1.13.exe",
@@ -1119,7 +1125,7 @@
    "assets": [
     {
      "name": "MIA-Toolkit-0.1.11.dmg",
-     "count": 7
+     "count": 8
     },
     {
      "name": "MIA-Toolkit-Setup-0.1.11.exe",
@@ -1272,5 +1278,5 @@
   }
  ],
  "referrers": [],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
