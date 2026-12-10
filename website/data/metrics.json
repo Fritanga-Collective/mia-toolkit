@@ -1121,6 +1121,12 @@
    "total": 152,
    "views14": 0,
    "uniques14": 0
+  },
+  {
+   "date": "2026-12-10",
+   "total": 153,
+   "views14": 0,
+   "uniques14": 0
   }
  ],
  "releases": [
@@ -1211,7 +1217,7 @@
     },
     {
      "name": "MIA-Toolkit-Setup-0.1.7.exe",
-     "count": 7
+     "count": 8
     }
    ]
   },
@@ -1308,5 +1314,5 @@
   }
  ],
  "referrers": [],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
